@@ -1,0 +1,14 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Original source videos
+*.MOV
+*.mov
+
+# Temporary previews and contact sheets
+*preview*
+*Preview*
+*contact-sheet*
+*Contact-Sheet*
+*.tmp

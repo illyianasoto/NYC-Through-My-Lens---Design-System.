@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A photography collection of New York City street art, graffiti, and everyday life.">
+  <title>Street Level | NYC Through My Lens</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="index.html" aria-label="NYC Through My Lens home">NYC Through My Lens</a>
+
+      <details class="menu">
+        <summary>Menu</summary>
+      </details>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro container" aria-labelledby="street-heading">
+      <div class="page-heading">
+        <p class="eyebrow">Everyday life collection</p>
+        <h1 id="street-heading">Street Level</h1>
+        <p>At street level, the city is always moving. Signs, murals, and everyday encounters reveal the stories happening around us.</p>
+        <a class="back-link" href="gallery.html">Back to Gallery</a>
+      </div>
+
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge Empire State street view">
+            <img src="Images/IMG_3940.jpeg" alt="Traffic and street signs with the Empire State Building in the distance">
+          </button>
+          <figcaption>Traffic, signs, and the familiar skyline</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge rain-soaked street photograph">
+            <img src="Images/IMG_8202.jpeg" alt="A rain-soaked city street reflecting traffic lights at night">
+          </button>
+          <figcaption>Night rain and passing traffic</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge illuminated city signs photograph">
+            <img src="Images/IMG_7099.jpeg" alt="A city corner with illuminated signs and buildings after dark">
+          </button>
+          <figcaption>Light spilling across the street</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge crosswalk photograph">
+            <img src="Images/IMG_7385.jpeg" alt="Pedestrians and cars moving through a busy city crosswalk">
+          </button>
+          <figcaption>Everyday movement at the corner</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge tree-lined street photograph">
+            <img src="Images/IMG_6843.jpeg" alt="A tree-lined city street with cars and distant traffic lights">
+          </button>
+          <figcaption>A pause between city movements</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge bridge and skyline photograph">
+            <img src="Images/FF498348-5010-42B0-AC99-D879632CCEBC.jpg" alt="The Manhattan Bridge and skyline rising above warm evening light">
+          </button>
+          <figcaption>Evening light above the bridge</figcaption>
+        </figure>
+      </div>
+
+      <section class="video-section" aria-labelledby="video-heading">
+        <h2 id="video-heading">The City in Motion</h2>
+        <div class="video-grid">
+          <figure class="video-card">
+            <video controls playsinline preload="metadata">
+              <source src="Videos/IMG_3201.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <figcaption>The movement of everyday city life.</figcaption>
+          </figure>
+
+          <figure class="video-card">
+            <video controls playsinline preload="metadata">
+              <source src="Videos/IMG_4556.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <figcaption>A quieter moment among the flowers and architecture.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Enlarged photograph">
+    <div class="lightbox-layout">
+      <img class="lightbox-image" src="Images/IMG_3940.jpeg" alt="Traffic and street signs with the Empire State Building in the distance">
+      <p class="lightbox-caption" id="lightbox-caption">Traffic, signs, and the familiar skyline</p>
+      <div class="lightbox-controls">
+        <button class="lightbox-previous" type="button">Previous</button>
+        <button class="lightbox-close" type="button" aria-label="Close photograph">Close</button>
+        <button class="lightbox-next" type="button">Next</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Illyiana Soto</p>
+    </div>
+  </footer>
+</body>
+</html>

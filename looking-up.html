@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A photography collection of New York City architecture and details seen from below.">
+  <title>Looking Up | NYC Through My Lens</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="index.html" aria-label="NYC Through My Lens home">NYC Through My Lens</a>
+
+      <details class="menu">
+        <summary>Menu</summary>
+      </details>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro container" aria-labelledby="looking-heading">
+      <div class="page-heading">
+        <p class="eyebrow">Architecture collection</p>
+        <h1 id="looking-heading">Looking Up</h1>
+        <p>Above the sidewalks, New York reveals old stonework, new lines, and surprising patterns against the sky.</p>
+        <a class="back-link" href="gallery.html">Back to Gallery</a>
+      </div>
+
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge stone building study">
+            <img src="Images/IMG_6850.jpeg" alt="Stone building facades rising against a broad open sky">
+          </button>
+          <figcaption>Stonework and open sky</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge red-brick architecture photograph">
+            <img src="Images/IMG_6693.jpeg" alt="Red-brick buildings arranged in a geometric architectural view">
+          </button>
+          <figcaption>Brick, angles, and window lines</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge bridge architecture photograph">
+            <img src="Images/IMG_6151.jpeg" alt="The heavy structure of a bridge seen across the city">
+          </button>
+          <figcaption>A study in structure</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge Empire State Building photograph">
+            <img src="Images/IMG_6792.jpeg" alt="The Empire State Building rising between nearby buildings">
+          </button>
+          <figcaption>A familiar skyline rising between buildings</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge vertical skyline photograph">
+            <img src="Images/IMG_6789.jpeg" alt="An upward view of the Empire State Building framed by surrounding towers">
+          </button>
+          <figcaption>The skyline from street level</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <button class="photo-open" type="button" aria-label="Enlarge architectural canyon photograph">
+            <img src="Images/IMG_5197.jpeg" alt="A narrow view toward a skyscraper framed by surrounding architecture">
+          </button>
+          <figcaption>Looking through the city's vertical lines</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Enlarged photograph">
+    <div class="lightbox-layout">
+      <img class="lightbox-image" src="Images/IMG_6850.jpeg" alt="Stone building facades rising against a broad open sky">
+      <p class="lightbox-caption" id="lightbox-caption">Stonework and open sky</p>
+      <div class="lightbox-controls">
+        <button class="lightbox-previous" type="button">Previous</button>
+        <button class="lightbox-close" type="button" aria-label="Close photograph">Close</button>
+        <button class="lightbox-next" type="button">Next</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Illyiana Soto</p>
+    </div>
+  </footer>
+</body>
+</html>
